@@ -36,22 +36,14 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1
 
 <================================================>
 
-#EXTINF:-1 group-title="EVENT 029/NOVEMBER/2026" tvg-logo="https://iili.io/FtSr5Mb.jpg", 21:05 WIB Sunderland vs Tottenham Hotspur
-https://play.aarray.cn/rrty/hd-zh-1-4558549_gqzm.m3u8?auth_key=1795964196-0-0-94ff3197a236ecf8a39f2f5cca39bdb1
+#EXTINF:-1 group-title="EVENT 029/NOVEMBER/2026" tvg-logo="https://iili.io/FtSr5Mb.jpg", 23:30 WIB Arsenal vs Manchester City
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+http://193.47.62.50/hls/AKKKS.m3u8
 
-#EXTINF:-1 group-title="EVENT 029/NOVEMBER/2026" tvg-logo="https://iili.io/FtSr5Mb.jpg", 21:05 WIB Sunderland vs Tottenham Hotspur
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
-
-#EXTINF:-1 group-title="EVENT 029/NOVEMBER/2026" tvg-logo="https://iili.io/FtSr5Mb.jpg", 21:05 WIB Fulham vs AFC Bournemouth
-https://play.aarray.cn/rrty/hd-zh-1-4558824_gqzm.m3u8?auth_key=1795964154-0-0-250732a14cd51cb1117b91d10b753edd
-
-#EXTINF:-1 group-title="EVENT 029/NOVEMBER/2026" tvg-logo="https://iili.io/FtSr5Mb.jpg", 21:05 WIB Crystal Palace vs Hull City
-https://play.aarray.cn/rrty/hd-zh-1-4558532_gqzm.m3u8?auth_key=1795964366-0-0-f44ae30813a6d44c6ddada46fc66adb4
-
-#EXTINF:-1 group-title="EVENT 029/NOVEMBER/2026" tvg-logo="https://iili.io/FtSr5Mb.jpg", 21:05 WIB Brighton & Hove Albion vs Newcastle United
-https://play.aarray.cn/rrty/hd-zh-1-4558530_gqzm.m3u8?auth_key=1795964121-0-0-d5c8634c59b366efddb060872ed9e321
+#EXTINF:-1 group-title="EVENT 029/NOVEMBER/2026" tvg-logo="https://iili.io/FtSr5Mb.jpg", 23:30 WIB Arsenal vs Manchester City
+https://play.aarray.cn/rrty/hd-zh-1-4558528_gqzm.m3u8?auth_key=1795973138-0-0-d5783bb5773f606e41bee36e924b5886&token=b7e004536674b9e1&device=4&platform=rrty
 
 #EXTINF:-1 group-title="EVENT 029/NOVEMBER/2026" tvg-logo="https://iili.io/FtSr5Mb.jpg", 23:30 WIB Arsenal vs Manchester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -59,12 +51,6 @@ https://play.aarray.cn/rrty/hd-zh-1-4558530_gqzm.m3u8?auth_key=1795964121-0-0-d5
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 <================>
-
-#EXTINF:-1 group-title="EVENT 029/NOVEMBER/2026" tvg-logo="https://iili.io/FtSMHX9.jpg", 20:00 WIB Valencia vs Osasuna
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
 #EXTINF:-1 group-title="EVENT 029/NOVEMBER/2026" tvg-logo="https://iili.io/FtSMHX9.jpg", 22:15 WIB Deportivo La Coruña vs Barcelona
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -86,14 +72,6 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/
 
 <================>
 
-#EXTINF:-1 group-title="EVENT 029/NOVEMBER/2026" tvg-logo="https://shorter.me/2E6e8", 21:00 WIB Sassuolo vs Napoli
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
 #EXTINF:-1 group-title="EVENT 030/NOVEMBER/2026" tvg-logo="https://shorter.me/2E6e8", 00:00 WIB Roma vs Monza
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -112,11 +90,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 
 <================>
 
-#EXTINF:-1 group-title="EVENT 029/NOVEMBER/2026" tvg-logo="https://abnnews.id/wp-content/uploads/2025/08/images-3-12.jpeg", 21:30 WIB Freiburg vs RB Leipzig
-#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
-https://iron1.xn--x2rw19a.space/puk3/usergenrx4t0l8sybkr.m3u8
-
 #EXTINF:-1 group-title="EVENT 029/NOVEMBER/2026" tvg-logo="https://abnnews.id/wp-content/uploads/2025/08/images-3-12.jpeg", 23:30 WIB Hoffenheim vs Augsburg
 #EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
@@ -128,14 +101,6 @@ https://iron1.xn--x2rw19a.space/puk3/usergenrx4t0l8sybkr.m3u8
 https://iron1.xn--x2rw19a.space/puk3/usergenrx4t0l8sybkr.m3u8
 
 <================>
-
-#EXTINF:-1 group-title="EVENT 029/NOVEMBER/2026" tvg-logo="https://shorter.me/87PxH", 20:30 WIB Feyenoord vs Ajax
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
 <=================== CADANGAN =============================>
 <================================================>
 <================>
