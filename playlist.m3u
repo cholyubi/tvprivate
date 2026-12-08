@@ -27,16 +27,31 @@ https://drive.google.com/uc?export=download&id=1GXT2ntc4zPZPQtiotFTTvhkwrdHVrQMy
 <================>
 <================================================>
 
-#EXTINF:-1 group-title="EVENT 08/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 15:30 WIB PSM vs Persik Kediri
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+#EXTINF:-1 group-title="EVENT 08/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB Adhyaksa vs Persija
+#EXTVLCOPT:http-origin=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://live.vivo155.com/live/sd-1-4614445.m3u8?txSecret=5e26cd1ee3f99688a66bd23a7ddb90e0&txTime=6B1802F2
 
+#EXTINF:-1 group-title="EVENT 08/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB Adhyaksa vs Persija
+https://pul-tenm.gkykp.com/live/sd-1-4614445.m3u8?txSecret=9f4971c405715af1885e280b8f42234e&txTime=6B193E89
+#EXTINF:-1 group-title="EVENT 08/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB Adhyaksa vs Persija
+https://pul-tenm.gkykp.com/live/sd-1-4614445.m3u8?txSecret=9f4971c405715af1885e280b8f42234e&txTime=6B193E89
 #EXTINF:-1 group-title="EVENT 08/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB Adhyaksa vs Persija
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
 
+#EXTINF:-1 group-title="EVENT 08/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB Madura United vs Bali United
+#EXTVLCOPT:http-origin=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://live.vivo155.com/live/sd-1-4614446.m3u8?txSecret=0082a8164e243283e1a975a5f95c2ae1&txTime=6B1802F2
+
+#EXTINF:-1 group-title="EVENT 08/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB Madura United vs Bali United
+https://live3.hztx2020.com/live/14302249_39059070ed80712f1d2bf727b9108d77_h1080p.m3u8
+#EXTINF:-1 group-title="EVENT 08/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB Madura United vs Bali United
+https://pul-tenm.gkykp.com/live/sd-1-4614446.m3u8?txSecret=a4ce514734c29b55802b04d49fbb5620&txTime=6B193E89
 #EXTINF:-1 group-title="EVENT 08/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB Madura United vs Bali United
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
@@ -72,6 +87,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/K2yDg", 03:00 WIB FC Barcelona vs Manchester City
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4628392_gqzm.m3u8?auth_key=1796764423-0-0-52482b2b7d8309238f12d095323f58d5&token=c64c2fc1281e6421&device=4&platform=rrty
+
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/K2yDg", 03:00 WIB AS Roma vs Sporting Lisbon
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4628380_gqzm.m3u8?auth_key=1796764563-0-0-30cb452d492a664b3c68c00f8f4c67b3&token=75f72947f8d0d387&device=4&platform=rrty
+
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/K2yDg", 03:00 WIB Napoli vs Club Brugge
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4628465_gqzm.m3u8?auth_key=1796764533-0-0-12e9c7d3dc2d5c5189478ab20bcbf745&token=0c0764203edf1c7d&device=4&platform=rrty
 
 <=================== CADANGAN =============================>
 <================================================>
