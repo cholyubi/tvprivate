@@ -16,9 +16,9 @@
 
 <===========================================================>
 
-#EXTINF:-1 group-title="EVENT 010/DESEMBER/2026" tvg-logo="https://iili.io/KxLFPLJ.md.png",001 TRAKTIR KOPI
-https://drive.google.com/uc?export=download&id=1GXT2ntc4zPZPQtiotFTTvhkwrdHVrQMy&usp
 #EXTINF:-1 group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://iili.io/KxLFPLJ.md.png",001 TRAKTIR KOPI
+https://drive.google.com/uc?export=download&id=1GXT2ntc4zPZPQtiotFTTvhkwrdHVrQMy&usp
+#EXTINF:-1 group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://iili.io/KxLFPLJ.md.png",001 TRAKTIR KOPI
 https://drive.google.com/uc?export=download&id=1GXT2ntc4zPZPQtiotFTTvhkwrdHVrQMy&usp
 
 <================>
@@ -26,71 +26,7 @@ https://drive.google.com/uc?export=download&id=1GXT2ntc4zPZPQtiotFTTvhkwrdHVrQMy
 #https://drive.google.com/uc?export=download&id=14oMEit0QyJY5u5bGXRz9nMeFmcpnPlP-&usp
 <================>
 <================================================>
-
-#EXTINF:-1 group-title="EVENT 010/DESEMBER/2026" tvg-logo="https://shorter.me/Jt3lg", 18:30 WIB Lion City Sailors vs Persib
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://nontonlagi.rctiplus.id/abvia/persib/manifest720.m3u8
-
-#EXTINF:-1 group-title="EVENT 010/DESEMBER/2026" tvg-logo="https://shorter.me/Jt3lg", 18:30 WIB Lion City Sailors vs Persib
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 9; SM-A730F Build/PPR1.180610.011) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.45 Mobile Safari/537.36
-https://ls-mp02stg.eo-edgefunctions7.com/out/v1/3170252e3fb0453085f2f4b0f8401a6b/manifest.mpd
-
-#EXTINF:-1 group-title="EVENT 010/DESEMBER/2026" tvg-logo="https://shorter.me/95prV", 19:00 WIB Persijap vs Persita
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5752869_1.m3u8?auth_key=1796990735-0-0-bc3f20aa4c4e3fe89a4dd35b6596051e
-#EXTINF:-1 group-title="EVENT 010/DESEMBER/2026" tvg-logo="https://shorter.me/95prV", 19:00 WIB Persijap vs Persita
-https://pul-tenm.gkykp.com/live/sd-1-4614451.m3u8?txSecret=8d66f491240bf933a2c60dcf1b7c0058&txTime=6B1BE7A0
-#EXTINF:-1 group-title="EVENT 010/DESEMBER/2026" tvg-logo="https://shorter.me/95prV", 19:00 WIB Persijap vs Persita
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel16.m3u8
-
-#EXTINF:-1 group-title="EVENT 010/DESEMBER/2026" tvg-logo="https://shorter.me/Jt3lg", 19:00 WIB Johor Darul Ta'zim vs Shan United
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://cleanstream.rctiplus.id/backup2.m3u8?auth_key=1796908078-3dc57d2231f8a2d64bd6a05774db9411-0-8b039b325122f65260bc7e7a9161f525
-
 <================================================>
-
-#EXTINF:-1 group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://shorter.me/--BIi", 00:45 WIB Omonia Nicosia vs Celtic
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-
-#EXTINF:-1 group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://shorter.me/--BIi", 00:45 WIB Jagiellonia Białystok vs Crystal Palace
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://shorter.me/--BIi", 03:00 WIB AFC Bournemouth vs Viktoria Plzeň
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://shorter.me/--BIi", 03:00 WIB Milan vs Sunderland
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-
-
-#EXTINF:-1 group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://shorter.me/FK28y", 03:00 WIB Hearts vs Borac Banja Luka
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-
-#EXTINF:-1 group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://shorter.me/FK28y", 03:00 WIB Brighton & Hove Albion vs Monaco
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-
 <================================================>
 <=================== CADANGAN =============================>
 <================================================>
@@ -2697,17 +2633,17 @@ https://bintangstreaming.my.id/1sultan1/dailymotion.php/.m3u8?id=x8en87f
 
 <=================== Badminton =============================>
 
-#EXTINF:-1 group-title="EVENT 010/DESEMBER/2026" tvg-logo="https://shorter.me/47hDj", 08:30 WIB HSBC BWF World Tour Finals 2026
-https://052d33b4b506ff051775da149c5848eb.v.smtcdns.net/play.cbalive.weibisai.com/live/4396488697671061_AiSD.m3u8?txSecret=196a47fc3466c25f0f9bc47d3651a11a&txTime=6B1B7540
-#EXTINF:-1 group-title="EVENT 010/DESEMBER/2026" tvg-logo="https://shorter.me/47hDj", 08:30 WIB HSBC BWF World Tour Finals 2026
-https://052d33b4b506ff051775da149c5848eb.v.smtcdns.net/play.cbalive.weibisai.com/live/4396488967631061_AiSD.m3u8?txSecret=e82275d18de9b0ce1218ebccc458fb7f&txTime=6B1B7540
+#EXTINF:-1 group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://cdn.skor.id/uploads/member/images/news/261126141311-384.jpeg", 08:30 WIB HSBC BWF World Tour Finals 2026
+https://052d33b4b506ff051775da149c5848eb.v.smtcdns.net/play.cbalive.weibisai.com/live/4396490756086061_AiSD.m3u8?txSecret=b57191fb004ede7c6fe31741ab5350fd&txTime=6B1CC6C0
+#EXTINF:-1 group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://cdn.skor.id/uploads/member/images/news/261126141311-384.jpeg", 08:30 WIB HSBC BWF World Tour Finals 2026
+https://052d33b4b506ff051775da149c5848eb.v.smtcdns.net/play.cbalive.weibisai.com/live/4396491098315061_AiSD.m3u8?txSecret=f54e42b835308db3dd58f3d08729b9e2&txTime=6B1CC6C0
 
-#EXTINF:-1 group-title="CADANGAN EVENT" tvg-logo="https://shorter.me/47hDj", 08:30 WIB HSBC BWF World Tour Finals 2026
+#EXTINF:-1 group-title="CADANGAN EVENT" tvg-logo="https://cdn.skor.id/uploads/member/images/news/261126141311-384.jpeg", 08:30 WIB HSBC BWF World Tour Finals 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live1.quickscoreboardz.com/live/channel61.m3u8?wsSecret=d6cfcce608b0c8d66b60f7a5d03a3a96&wsABSTime=1796924710
 
-#EXTINF:-1 group-title="CADANGAN EVENT" tvg-logo="https://shorter.me/47hDj", 08:30 WIB HSBC BWF World Tour Finals 2026
+#EXTINF:-1 group-title="CADANGAN EVENT" tvg-logo="https://cdn.skor.id/uploads/member/images/news/261126141311-384.jpeg", 08:30 WIB HSBC BWF World Tour Finals 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live1.quickscoreboardz.com/live/channel62.m3u8?wsSecret=2d493531cc9ef3d55ec181ce8d71983e&wsABSTime=1796924804
@@ -2716,3 +2652,8 @@ https://live1.quickscoreboardz.com/live/channel62.m3u8?wsSecret=2d493531cc9ef3d5
 
 <================================================>
 
+#EXTINF:-1 group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://shorter.me/yDHTs", 17:00 WIB Uijeongbu KB Insurance Stars vs Cheonan Skywalkers
+https://livecloud.pstatic.net/chzzk/lip2_kr/cflexnmss2u0002/fcsorqd29pvpckncoff5pceaw1pdby32zdri/9ovycsfugeanzj4efykmmvp1pdby32z9cz_hls_playlist.m3u8?hdnts=st=1796982490~exp=1797043700~acl=*/fcsorqd29pvpckncoff5pceaw1pdby32zdri/*~hmac=f8efe9008f8ba0633b4058dbe817f49c2e51ddb030f3b3f37742c66f58baeb71
+
+#EXTINF:-1 group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://shorter.me/yDHTs", 17:00 WIB Heungkuk Pink Spiders (W) vs Korea Expressway (W)
+https://ex-nlive-streaming.navercdn.com/chzzk/lip2_kr/cflexnmss2u0007/vi83fwz6agjoa03tpyprxqtco1cr5xfdhwtm/apfvjxhpuuo21tnmohmgyle1cr5xfdhsyu_hls_playlist.m3u8?hdnts=st=1796982502~exp=1797043712~acl=*/vi83fwz6agjoa03tpyprxqtco1cr5xfdhwtm/*~hmac=efc027a4b01e0a0e0736d58b7ab54aa6578f9ae7fabf48a2ee4f68371c24b594 
